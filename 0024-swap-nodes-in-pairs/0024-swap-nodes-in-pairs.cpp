@@ -9,7 +9,7 @@ public:
             return head;
         }
         ListNode*temp=head->next;
-        head->next=swapPairs(head->next->next);
+        head->next=swapPairs(head->next->next);// by using recursion
         temp->next=head;
         return temp;
     }
