@@ -1,19 +1,34 @@
 class Solution {
 public:
     int pairSum(ListNode* head) {
-        vector<int>vec;
-        int result=0;
-        ListNode* curr=head;
-        while(curr!=NULL){
-            vec.push_back(curr->val);
-            curr=curr->next;
+        // Find mid
+        ListNode*slow=head;
+        ListNode*fast=head;
+        while(fast!=NULL && fast->next!=NULL){
+            slow=slow->next;
+            fast=fast->next->next;
         }
-        int i=0;
-        int j=vec.size()-1;
-        while(i<j){
-            result=max(result,vec[i]+vec[j]);
-            i++,j--;
+        ListNode*mid=slow;
+
+        // revere the 2nd half of the Linked list
+        ListNode*prev=NULL;
+        ListNode*nextNode=NULL;
+        while(mid!=NULL){
+            nextNode=mid->next;
+            mid->next=prev;
+            prev=mid;
+            mid=nextNode;
+        }
+
+        ListNode*curr=head;
+        int result=0;
+        while(prev!=NULL){
+            result=max(result,curr->val+prev->val);
+            curr=curr->next;
+            prev=prev->next;
         }
         return result;
+      
+
     }
 };
