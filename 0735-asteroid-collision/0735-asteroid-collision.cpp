@@ -2,30 +2,30 @@ class Solution {
 public:
     vector<int> asteroidCollision(vector<int>& asteroids) {
         int n = asteroids.size();
-        stack<int>st;
+        vector<int>vec;
         for(int &a :asteroids){
             // when collision occurs
-            while(!st.empty() && a<0 && st.top()>0){
-                if(abs(a)>st.top()){
-                    st.pop();
+            while(!vec.empty() && a<0 && vec.back()>0){
+                if(abs(a)>vec.back()){
+                    vec.pop_back();
                 }
-                else if(abs(a)<st.top()){
+                else if(abs(a)<vec.back()){
                     a=0;
                 }
                 else{
                     a=0;
-                    st.pop();
+                    vec.pop_back();
                 }
             }
             if(a!=0){
-                st.push(a);
+                vec.push_back(a);
             }
         }
          
         vector<int>result;
-        while(!st.empty()){
-            result.push_back(st.top());
-            st.pop();
+        while(!vec.empty()){
+            result.push_back(vec.back());
+            vec.pop_back();
         } 
 
         reverse(result.begin(),result.end());
