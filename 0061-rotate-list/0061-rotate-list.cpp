@@ -14,8 +14,8 @@ public:
         if(k==0){
             return head;
         }
-        origTail->next=head;
 
+        origTail->next=head;
         int remain=l-k;
         ListNode* newTail=head;
         for(int i=1;i<remain;i++){
