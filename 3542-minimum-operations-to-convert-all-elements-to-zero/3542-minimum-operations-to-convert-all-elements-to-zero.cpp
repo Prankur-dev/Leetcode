@@ -5,11 +5,14 @@ public:
         stack<int>st;
         int ops=0;
         for(int i=0;i<n;i++){
+            if(nums[i]==0){
+                while(!st.empty()){
+                    st.pop();
+                }
+                continue;
+            }
             while(!st.empty() && st.top()>nums[i]){
                 st.pop();
-            }
-            if(nums[i]==0){
-                continue;
             }
             if(st.empty() || st.top()<nums[i]){
                 st.push(nums[i]);
