@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Prankur-dev/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Prankur-dev/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Prankur-dev/Leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Prankur-dev/Leetcode/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Prankur-dev/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Prankur-dev/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Prankur-dev/Leetcode/tree/master/0118-pascals-triangle) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Prankur-dev/Leetcode/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Prankur-dev/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0071-simplify-path](https://github.com/Prankur-dev/Leetcode/tree/master/0071-simplify-path) |
+| [0079-word-search](https://github.com/Prankur-dev/Leetcode/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Prankur-dev/Leetcode/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/Prankur-dev/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0224-basic-calculator](https://github.com/Prankur-dev/Leetcode/tree/master/0224-basic-calculator) |
@@ -369,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Prankur-dev/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Prankur-dev/Leetcode/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/Prankur-dev/Leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Prankur-dev/Leetcode/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Prankur-dev/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [1260-shift-2d-grid](https://github.com/Prankur-dev/Leetcode/tree/master/1260-shift-2d-grid) |
 | [1901-find-a-peak-element-ii](https://github.com/Prankur-dev/Leetcode/tree/master/1901-find-a-peak-element-ii) |
@@ -555,6 +558,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Prankur-dev/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Prankur-dev/Leetcode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/Prankur-dev/Leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Prankur-dev/Leetcode/tree/master/0079-word-search) |
 ## Newton's Method
 |  |
 | ------- |
@@ -642,4 +646,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/Prankur-dev/Leetcode/tree/master/2197-replace-non-coprime-numbers-in-array) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Prankur-dev/Leetcode/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
