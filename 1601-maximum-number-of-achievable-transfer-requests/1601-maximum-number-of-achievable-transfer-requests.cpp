@@ -23,12 +23,12 @@ public:
         resultant[from]--;
         resultant[to]++;
 
-        backTrack(idx+1,cnt+1,n,resultant,requests);
+        backTrack(idx+1,cnt+1,n,resultant,requests);// taken 
 
         resultant[from]++;
         resultant[to]--;
       
-        backTrack(idx+1,cnt,n,resultant,requests);
+        backTrack(idx+1,cnt,n,resultant,requests); // Not Taken
 
     }
 
