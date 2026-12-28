@@ -1,23 +1,31 @@
 class Solution {
 public:
 
-    void permute(vector<int>&arr,vector<vector<int>>&ans,int index){
-        if(index==arr.size()){
-            ans.push_back(arr);
+    int n;
+    vector<vector<int>> result;
+    unordered_set<int>st;
+    void solve(vector<int> &curr, vector<int> &nums){
+        if(curr.size()==n){
+            result.push_back(curr);
             return;
         }
-        for(int i=index;i<arr.size();i++){
 
-        swap(arr[index],arr[i]);
-        permute(arr,ans,index+1);
-        swap(arr[index],arr[i]);
+        for(int i=0;i<n;i++){
+            if(st.find(nums[i])==st.end()){
+                curr.push_back(nums[i]);
+                st.insert(nums[i]);
+
+                solve(curr,nums);
+                curr.pop_back();
+                st.erase(nums[i]);
+            }
         }
     }
-
     vector<vector<int>> permute(vector<int>& nums) {
-        int n=nums.size();
-        vector<vector<int>> ans;
-        permute(nums,ans,0);
-        return ans;
+        vector<int> curr;
+        n = nums.size();
+        solve(curr,nums);
+
+        return result;
     }
 };
