@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/Prankur-dev/Leetcode/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/Prankur-dev/Leetcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Prankur-dev/Leetcode/tree/master/0290-word-pattern) |
+| [0301-remove-invalid-parentheses](https://github.com/Prankur-dev/Leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/Prankur-dev/Leetcode/tree/master/0344-reverse-string) |
 | [0459-repeated-substring-pattern](https://github.com/Prankur-dev/Leetcode/tree/master/0459-repeated-substring-pattern) |
 | [0648-replace-words](https://github.com/Prankur-dev/Leetcode/tree/master/0648-replace-words) |
@@ -610,6 +611,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Prankur-dev/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Prankur-dev/Leetcode/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Prankur-dev/Leetcode/tree/master/0131-palindrome-partitioning) |
+| [0301-remove-invalid-parentheses](https://github.com/Prankur-dev/Leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0491-non-decreasing-subsequences](https://github.com/Prankur-dev/Leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0980-unique-paths-iii](https://github.com/Prankur-dev/Leetcode/tree/master/0980-unique-paths-iii) |
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/Prankur-dev/Leetcode/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
@@ -722,4 +724,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Prankur-dev/Leetcode/tree/master/0037-sudoku-solver) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0301-remove-invalid-parentheses](https://github.com/Prankur-dev/Leetcode/tree/master/0301-remove-invalid-parentheses) |
 <!---LeetCode Topics End-->
